@@ -55,7 +55,7 @@ bitbake core-image-base
 ````
 This bitbake execution should show meta-raspberrypi layer or any new layer added in Build configuration as below: 
 
-https://github.com/swatikadivar/yocto-assignments-base/blob/master/Output_screenshots/build_configuration.PNG
+![](https://github.com/swatikadivar/yocto-assignments-base/blob/master/Output_screenshots/build_configuration.PNG)
 
 Once execution completes without any issue, it will create an image at build/tmp/deploy/images/<machine_name>/<image_type_specified> depending on the type specified in build.sh file.
 
