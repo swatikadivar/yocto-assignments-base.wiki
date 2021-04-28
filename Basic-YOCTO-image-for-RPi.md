@@ -63,3 +63,10 @@ Flash this image on SD card and bring up RaspberryPi with the image flashed on S
 
 # Output
 
+![RPi booting with Yocto Image](https://github.com/swatikadivar/yocto-assignments-base/blob/master/Output_screenshots/rpi_booting.jpeg)
+
+![](https://github.com/swatikadivar/yocto-assignments-base/blob/master/Output_screenshots/Rpi_booting1.jpeg)
+
+![Login Prompt](https://github.com/swatikadivar/yocto-assignments-base/blob/master/Output_screenshots/rpi_booted_root_login.jpeg)
+
+Once RaspberryPi booting completes, one should get above login prompt. Login with root as login id. Password is not required.
